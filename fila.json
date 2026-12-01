@@ -4716,7 +4716,7 @@
   },
   {
     "id": "2026-11-30_story6",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-11-30T19:30:00-03:00",
     "tipo": "story",
     "tema": "agenda",
@@ -4726,11 +4726,12 @@
     ],
     "legenda": "",
     "tentativas": 1,
-    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-11-30_story7",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-11-30T22:00:00-03:00",
     "tipo": "story",
     "tema": "sites",
@@ -4738,7 +4739,8 @@
     "imagens": [
       "midia/2026-11-30/stories/7.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-01_story1",
@@ -4750,7 +4752,9 @@
     "imagens": [
       "midia/2026-12-01/stories/1.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "tentativas": 1,
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
   },
   {
     "id": "2026-12-01_story2",
