@@ -5693,5 +5693,605 @@
       "midia/2026-12-10/stories/7.jpg"
     ],
     "legenda": ""
+  },
+  {
+    "id": "2026-12-11_story1",
+    "status": "pendente",
+    "quando": "2026-12-11T07:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Pago comissão por pedido?",
+    "imagens": [
+      "midia/2026-12-11/stories/1.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-11_story2",
+    "status": "pendente",
+    "quando": "2026-12-11T09:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Qual a diferença entre landing page e site?",
+    "imagens": [
+      "midia/2026-12-11/stories/2.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-11_story3",
+    "status": "pendente",
+    "quando": "2026-12-11T11:00:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "Posso bloquear dias e horários?",
+    "imagens": [
+      "midia/2026-12-11/stories/3.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-11_story4",
+    "status": "pendente",
+    "quando": "2026-12-11T13:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Vocês escrevem os textos do site?",
+    "imagens": [
+      "midia/2026-12-11/stories/4.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-11_story5",
+    "status": "pendente",
+    "quando": "2026-12-11T16:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Dá para colocar foto em cada prato?",
+    "imagens": [
+      "midia/2026-12-11/stories/5.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-11_story6",
+    "status": "pendente",
+    "quando": "2026-12-11T19:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Site serve para profissional autônomo?",
+    "imagens": [
+      "midia/2026-12-11/stories/6.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-11_5",
+    "status": "pendente",
+    "quando": "2026-12-11T21:00:00-03:00",
+    "tipo": "post",
+    "tema": "cardapio",
+    "titulo": "O cliente decide o pedido em menos de 2 minutos.",
+    "imagens": [
+      "midia/2026-12-11/5/01.jpg"
+    ],
+    "legenda": "Um cardápio bem organizado faz o cliente gastar mais e decidir mais rápido. 🍔🍕\n\nNo cardápio digital você destaca os campeões de venda, sugere adicionais e combos e deixa tudo bonito no celular.\n\n💬 Comente CARDÁPIO que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #cardapiodigital #restaurantes #pizzaria"
+  },
+  {
+    "id": "2026-12-11_story7",
+    "status": "pendente",
+    "quando": "2026-12-11T22:00:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "O cliente precisa criar conta para agendar?",
+    "imagens": [
+      "midia/2026-12-11/stories/7.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-12_story1",
+    "status": "pendente",
+    "quando": "2026-12-12T07:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Meu site vai ser igual a um modelo pronto?",
+    "imagens": [
+      "midia/2026-12-12/stories/1.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-12_story2",
+    "status": "pendente",
+    "quando": "2026-12-12T09:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Funciona para delivery e para mesa?",
+    "imagens": [
+      "midia/2026-12-12/stories/2.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-12_story3",
+    "status": "pendente",
+    "quando": "2026-12-12T11:00:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Posso vender produtos pelo site?",
+    "imagens": [
+      "midia/2026-12-12/stories/3.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-12_story4",
+    "status": "pendente",
+    "quando": "2026-12-12T13:30:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "Onde coloco o link da agenda?",
+    "imagens": [
+      "midia/2026-12-12/stories/4.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-12_story5",
+    "status": "pendente",
+    "quando": "2026-12-12T16:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Como é o processo para fazer meu site?",
+    "imagens": [
+      "midia/2026-12-12/stories/5.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-12_story6",
+    "status": "pendente",
+    "quando": "2026-12-12T19:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Consigo colocar taxa de entrega por bairro?",
+    "imagens": [
+      "midia/2026-12-12/stories/6.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-12_story7",
+    "status": "pendente",
+    "quando": "2026-12-12T22:00:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Por que meu negócio precisa de site em 2026?",
+    "imagens": [
+      "midia/2026-12-12/stories/7.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-13_story1",
+    "status": "pendente",
+    "quando": "2026-12-13T07:30:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "Para quais profissões serve a agenda online?",
+    "imagens": [
+      "midia/2026-12-13/stories/1.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-13_story2",
+    "status": "pendente",
+    "quando": "2026-12-13T09:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "O site fica rápido?",
+    "imagens": [
+      "midia/2026-12-13/stories/2.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-13_story3",
+    "status": "pendente",
+    "quando": "2026-12-13T11:00:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Dá para oferecer adicionais e combos?",
+    "imagens": [
+      "midia/2026-12-13/stories/3.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-13_story4",
+    "status": "pendente",
+    "quando": "2026-12-13T13:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Posso mostrar meus trabalhos e depoimentos?",
+    "imagens": [
+      "midia/2026-12-13/stories/4.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-13_story5",
+    "status": "pendente",
+    "quando": "2026-12-13T16:30:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "Consigo ver minha agenda pelo celular?",
+    "imagens": [
+      "midia/2026-12-13/stories/5.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-13_story6",
+    "status": "pendente",
+    "quando": "2026-12-13T19:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Atende negócios de outras cidades?",
+    "imagens": [
+      "midia/2026-12-13/stories/6.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-13_story7",
+    "status": "pendente",
+    "quando": "2026-12-13T22:00:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Site é gasto ou investimento?",
+    "imagens": [
+      "midia/2026-12-13/stories/7.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-14_story1",
+    "status": "pendente",
+    "quando": "2026-12-14T07:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Meu cardápio pode ter a cara da minha marca?",
+    "imagens": [
+      "midia/2026-12-14/stories/1.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-14_story2",
+    "status": "pendente",
+    "quando": "2026-12-14T09:30:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "E se o cliente quiser remarcar?",
+    "imagens": [
+      "midia/2026-12-14/stories/2.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-14_story3",
+    "status": "pendente",
+    "quando": "2026-12-14T11:00:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Posso colocar formulário de contato?",
+    "imagens": [
+      "midia/2026-12-14/stories/3.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-14_story4",
+    "status": "pendente",
+    "quando": "2026-12-14T13:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Funciona para lanchonete pequena?",
+    "imagens": [
+      "midia/2026-12-14/stories/4.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-14_story5",
+    "status": "pendente",
+    "quando": "2026-12-14T16:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Já tenho site, mas ele está feio e antigo. Dá para refazer?",
+    "imagens": [
+      "midia/2026-12-14/stories/5.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-14_story6",
+    "status": "pendente",
+    "quando": "2026-12-14T19:30:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "A agenda online substitui a secretária?",
+    "imagens": [
+      "midia/2026-12-14/stories/6.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-14_story7",
+    "status": "pendente",
+    "quando": "2026-12-14T22:00:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Como recebo os contatos do site?",
+    "imagens": [
+      "midia/2026-12-14/stories/7.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-15_story1",
+    "status": "pendente",
+    "quando": "2026-12-15T07:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Posso definir horário de funcionamento?",
+    "imagens": [
+      "midia/2026-12-15/stories/1.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-15_story2",
+    "status": "pendente",
+    "quando": "2026-12-15T09:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "O site aparece no Google Maps?",
+    "imagens": [
+      "midia/2026-12-15/stories/2.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-15_story3",
+    "status": "pendente",
+    "quando": "2026-12-15T11:00:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "Consigo cobrar sinal no agendamento?",
+    "imagens": [
+      "midia/2026-12-15/stories/3.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-15_story4",
+    "status": "pendente",
+    "quando": "2026-12-15T13:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Que informações eu preciso para começar?",
+    "imagens": [
+      "midia/2026-12-15/stories/4.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-15_story5",
+    "status": "pendente",
+    "quando": "2026-12-15T16:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Quanto tempo leva para o cardápio ficar pronto?",
+    "imagens": [
+      "midia/2026-12-15/stories/5.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-15_story6",
+    "status": "pendente",
+    "quando": "2026-12-15T19:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Como faço para pedir meu orçamento?",
+    "imagens": [
+      "midia/2026-12-15/stories/6.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-15_story7",
+    "status": "pendente",
+    "quando": "2026-12-15T22:00:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Quanto custa um site?",
+    "imagens": [
+      "midia/2026-12-15/stories/7.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-16_story1",
+    "status": "pendente",
+    "quando": "2026-12-16T07:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Em quanto tempo meu site fica pronto?",
+    "imagens": [
+      "midia/2026-12-16/stories/1.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-16_story2",
+    "status": "pendente",
+    "quando": "2026-12-16T09:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "O cliente precisa baixar aplicativo para ver o cardápio?",
+    "imagens": [
+      "midia/2026-12-16/stories/2.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-16_story3",
+    "status": "pendente",
+    "quando": "2026-12-16T11:00:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "Meu cliente consegue agendar sozinho?",
+    "imagens": [
+      "midia/2026-12-16/stories/3.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-16_story4",
+    "status": "pendente",
+    "quando": "2026-12-16T13:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Preciso entender de tecnologia para ter um site?",
+    "imagens": [
+      "midia/2026-12-16/stories/4.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-16_story5",
+    "status": "pendente",
+    "quando": "2026-12-16T16:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Meu site vai aparecer no Google?",
+    "imagens": [
+      "midia/2026-12-16/stories/5.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-16_story6",
+    "status": "pendente",
+    "quando": "2026-12-16T19:30:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "Consigo mudar os preços do cardápio sozinho?",
+    "imagens": [
+      "midia/2026-12-16/stories/6.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-16_story7",
+    "status": "pendente",
+    "quando": "2026-12-16T22:00:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Já tenho Instagram. Preciso de site?",
+    "imagens": [
+      "midia/2026-12-16/stories/7.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-17_story1",
+    "status": "pendente",
+    "quando": "2026-12-17T07:30:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "A agenda manda lembrete para o cliente?",
+    "imagens": [
+      "midia/2026-12-17/stories/1.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-17_story2",
+    "status": "pendente",
+    "quando": "2026-12-17T09:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "O site funciona bem no celular?",
+    "imagens": [
+      "midia/2026-12-17/stories/2.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-17_story3",
+    "status": "pendente",
+    "quando": "2026-12-17T11:00:00-03:00",
+    "tipo": "story",
+    "tema": "cardapio",
+    "titulo": "O pedido chega como para mim?",
+    "imagens": [
+      "midia/2026-12-17/stories/3.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-17_story4",
+    "status": "pendente",
+    "quando": "2026-12-17T13:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Posso ter um botão de WhatsApp no site?",
+    "imagens": [
+      "midia/2026-12-17/stories/4.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-17_story5",
+    "status": "pendente",
+    "quando": "2026-12-17T16:30:00-03:00",
+    "tipo": "story",
+    "tema": "agenda",
+    "titulo": "Funciona para quem tem mais de um profissional?",
+    "imagens": [
+      "midia/2026-12-17/stories/5.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-17_story6",
+    "status": "pendente",
+    "quando": "2026-12-17T19:30:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "Eu ganho o domínio com o meu nome?",
+    "imagens": [
+      "midia/2026-12-17/stories/6.jpg"
+    ],
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-17_story7",
+    "status": "pendente",
+    "quando": "2026-12-17T22:00:00-03:00",
+    "tipo": "story",
+    "tema": "sites",
+    "titulo": "E se eu quiser mudar algo depois?",
+    "imagens": [
+      "midia/2026-12-17/stories/7.jpg"
+    ],
+    "legenda": ""
   }
 ]
