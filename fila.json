@@ -5647,7 +5647,7 @@
   },
   {
     "id": "2026-12-10_story1",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-10T07:30:00-03:00",
     "tipo": "story",
     "tema": "agenda",
@@ -5655,11 +5655,12 @@
     "imagens": [
       "midia/2026-12-10/stories/1.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-10_1",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-10T08:00:00-03:00",
     "tipo": "post",
     "tema": "agenda",
@@ -5667,11 +5668,12 @@
     "imagens": [
       "midia/2026-12-10/1/01.jpg"
     ],
-    "legenda": "Enquanto você aproveita o domingo, seus clientes já estão agendando a semana. 🛋️📅\n\nIsso é ter uma agenda online trabalhando por você.\n\n💬 Comente AGENDA que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #agendaonline #qualidadedevida #barbearia"
+    "legenda": "Enquanto você aproveita o domingo, seus clientes já estão agendando a semana. 🛋️📅\n\nIsso é ter uma agenda online trabalhando por você.\n\n💬 Comente AGENDA que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #agendaonline #qualidadedevida #barbearia",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-10_story2",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-10T09:30:00-03:00",
     "tipo": "story",
     "tema": "sites",
@@ -5679,11 +5681,12 @@
     "imagens": [
       "midia/2026-12-10/stories/2.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-10_story3",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-10T11:00:00-03:00",
     "tipo": "story",
     "tema": "cardapio",
@@ -5691,11 +5694,12 @@
     "imagens": [
       "midia/2026-12-10/stories/3.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-10_story4",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-10T13:30:00-03:00",
     "tipo": "story",
     "tema": "sites",
@@ -5703,11 +5707,12 @@
     "imagens": [
       "midia/2026-12-10/stories/4.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-10_story5",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-10T16:30:00-03:00",
     "tipo": "story",
     "tema": "agenda",
@@ -5715,11 +5720,12 @@
     "imagens": [
       "midia/2026-12-10/stories/5.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-10_4",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-10T18:30:00-03:00",
     "tipo": "post",
     "tema": "sites",
@@ -5727,11 +5733,12 @@
     "imagens": [
       "midia/2026-12-10/4/01.jpg"
     ],
-    "legenda": "Nova semana, nova chance de tirar aquele projeto do papel. 🚀\n\nEu ajudo negócios e profissionais a venderem mais com:\n✅ Sites profissionais\n✅ Cardápios digitais\n✅ Agendas online\n\n💬 Comente SITE que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #criacaodesites #cardapiodigital #siteprofissional"
+    "legenda": "Nova semana, nova chance de tirar aquele projeto do papel. 🚀\n\nEu ajudo negócios e profissionais a venderem mais com:\n✅ Sites profissionais\n✅ Cardápios digitais\n✅ Agendas online\n\n💬 Comente SITE que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #criacaodesites #cardapiodigital #siteprofissional",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-10_story6",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-10T19:30:00-03:00",
     "tipo": "story",
     "tema": "sites",
@@ -5739,7 +5746,8 @@
     "imagens": [
       "midia/2026-12-10/stories/6.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-10_story7",
@@ -5751,7 +5759,9 @@
     "imagens": [
       "midia/2026-12-10/stories/7.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "tentativas": 1,
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
   },
   {
     "id": "2026-12-11_story1",
