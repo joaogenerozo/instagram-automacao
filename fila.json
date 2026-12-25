@@ -7225,7 +7225,7 @@
   },
   {
     "id": "2026-12-25_story1",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-25T07:30:00-03:00",
     "tipo": "story",
     "tema": "cardapio",
@@ -7233,11 +7233,12 @@
     "imagens": [
       "midia/2026-12-25/stories/1.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-25_1",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-25T08:00:00-03:00",
     "tipo": "post",
     "tema": "sites",
@@ -7245,11 +7246,12 @@
     "imagens": [
       "midia/2026-12-25/1/01.jpg"
     ],
-    "legenda": "Hoje, antes de comprar, quase todo mundo pesquisa no Google. Se o seu negócio não aparece, o cliente simplesmente vai para quem aparece.\n\nUm site profissional coloca sua empresa no mapa, mostra seus serviços e leva o cliente direto para o seu WhatsApp.\n\n💬 Comente SITE que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #criacaodesites #sitesprofissionais #siteprofissional"
+    "legenda": "Hoje, antes de comprar, quase todo mundo pesquisa no Google. Se o seu negócio não aparece, o cliente simplesmente vai para quem aparece.\n\nUm site profissional coloca sua empresa no mapa, mostra seus serviços e leva o cliente direto para o seu WhatsApp.\n\n💬 Comente SITE que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #criacaodesites #sitesprofissionais #siteprofissional",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-25_story2",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-25T09:30:00-03:00",
     "tipo": "story",
     "tema": "sites",
@@ -7257,7 +7259,8 @@
     "imagens": [
       "midia/2026-12-25/stories/2.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-25_story3",
@@ -7269,7 +7272,9 @@
     "imagens": [
       "midia/2026-12-25/stories/3.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "tentativas": 1,
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
   },
   {
     "id": "2026-12-25_story4",
