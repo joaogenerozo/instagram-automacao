@@ -7292,7 +7292,7 @@
   },
   {
     "id": "2026-12-25_story5",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-25T16:30:00-03:00",
     "tipo": "story",
     "tema": "cardapio",
@@ -7302,11 +7302,12 @@
     ],
     "legenda": "",
     "tentativas": 1,
-    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-25_4",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-25T18:30:00-03:00",
     "tipo": "post",
     "tema": "sites",
@@ -7314,7 +7315,8 @@
     "imagens": [
       "midia/2026-12-25/4/01.jpg"
     ],
-    "legenda": "Muita gente acha que ter Instagram basta. Mas o perfil não é seu: é da plataforma.\n\nO site é o seu endereço próprio na internet. Aparece no Google, passa mais credibilidade e reúne tudo o que o cliente precisa saber em um só lugar.\n\nUse o Instagram para atrair e o site para converter. 🚀\n\n💬 Comente SITE que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #criacaodesites #siteprofissional #sitesparapequenasempresas"
+    "legenda": "Muita gente acha que ter Instagram basta. Mas o perfil não é seu: é da plataforma.\n\nO site é o seu endereço próprio na internet. Aparece no Google, passa mais credibilidade e reúne tudo o que o cliente precisa saber em um só lugar.\n\nUse o Instagram para atrair e o site para converter. 🚀\n\n💬 Comente SITE que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #criacaodesites #siteprofissional #sitesparapequenasempresas",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-25_story6",
@@ -7326,7 +7328,9 @@
     "imagens": [
       "midia/2026-12-25/stories/6.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "tentativas": 1,
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
   },
   {
     "id": "2026-12-25_5",
@@ -7338,7 +7342,9 @@
     "imagens": [
       "midia/2026-12-25/5/01.jpg"
     ],
-    "legenda": "Um cardápio bem organizado faz o cliente gastar mais e decidir mais rápido. 🍔🍕\n\nNo cardápio digital você destaca os campeões de venda, sugere adicionais e combos e deixa tudo bonito no celular.\n\n💬 Comente CARDÁPIO que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #cardapiodigital #restaurantes #pizzaria"
+    "legenda": "Um cardápio bem organizado faz o cliente gastar mais e decidir mais rápido. 🍔🍕\n\nNo cardápio digital você destaca os campeões de venda, sugere adicionais e combos e deixa tudo bonito no celular.\n\n💬 Comente CARDÁPIO que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #cardapiodigital #restaurantes #pizzaria",
+    "tentativas": 1,
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
   },
   {
     "id": "2026-12-25_story7",
