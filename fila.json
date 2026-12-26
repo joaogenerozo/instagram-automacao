@@ -7363,7 +7363,7 @@
   },
   {
     "id": "2026-12-26_story1",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-26T07:30:00-03:00",
     "tipo": "story",
     "tema": "sites",
@@ -7371,7 +7371,8 @@
     "imagens": [
       "midia/2026-12-26/stories/1.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-26_1",
@@ -7383,7 +7384,9 @@
     "imagens": [
       "midia/2026-12-26/1/01.jpg"
     ],
-    "legenda": "Sabe aquele cliente que marca e não aparece? Com lembrete automático, as faltas caem muito.\n\nA agenda online avisa o cliente antes do horário e deixa ele confirmar ou remarcar com um toque. Você para de perder dinheiro com cadeira vazia. 💸\n\n💬 Comente AGENDA que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #agendaonline #barbeiro #barbearia"
+    "legenda": "Sabe aquele cliente que marca e não aparece? Com lembrete automático, as faltas caem muito.\n\nA agenda online avisa o cliente antes do horário e deixa ele confirmar ou remarcar com um toque. Você para de perder dinheiro com cadeira vazia. 💸\n\n💬 Comente AGENDA que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #agendaonline #barbeiro #barbearia",
+    "tentativas": 1,
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
   },
   {
     "id": "2026-12-26_story2",
@@ -7395,7 +7398,9 @@
     "imagens": [
       "midia/2026-12-26/stories/2.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "tentativas": 1,
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
   },
   {
     "id": "2026-12-26_story3",
