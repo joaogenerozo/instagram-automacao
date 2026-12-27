@@ -7490,7 +7490,7 @@
   },
   {
     "id": "2026-12-27_story2",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-27T09:30:00-03:00",
     "tipo": "story",
     "tema": "sites",
@@ -7500,11 +7500,12 @@
     ],
     "legenda": "",
     "tentativas": 1,
-    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-27_story3",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-27T11:00:00-03:00",
     "tipo": "story",
     "tema": "cardapio",
@@ -7514,11 +7515,12 @@
     ],
     "legenda": "",
     "tentativas": 1,
-    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-27_2",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-27T12:00:00-03:00",
     "tipo": "carrossel",
     "tema": "sites",
@@ -7533,7 +7535,8 @@
       "midia/2026-12-27/2/07.jpg",
       "midia/2026-12-27/2/08.jpg"
     ],
-    "legenda": "Antes de contratar um site, confira este checklist. ✅\n\nArrasta para o lado e salve para consultar depois.\n\nTodos os sites que eu entrego já vêm com esses itens. Bora tirar o seu do papel?\n\n💬 Comente SITE que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #criacaodesites #siteprofissional #sitesparapequenasempresas"
+    "legenda": "Antes de contratar um site, confira este checklist. ✅\n\nArrasta para o lado e salve para consultar depois.\n\nTodos os sites que eu entrego já vêm com esses itens. Bora tirar o seu do papel?\n\n💬 Comente SITE que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #criacaodesites #siteprofissional #sitesparapequenasempresas",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-27_story4",
@@ -7545,7 +7548,9 @@
     "imagens": [
       "midia/2026-12-27/stories/4.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "tentativas": 1,
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
   },
   {
     "id": "2026-12-27_story5",
