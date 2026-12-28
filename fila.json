@@ -7568,7 +7568,7 @@
   },
   {
     "id": "2026-12-27_4",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-27T18:30:00-03:00",
     "tipo": "post",
     "tema": "sites",
@@ -7578,11 +7578,12 @@
     ],
     "legenda": "Um site parece custo, mas é investimento que se paga com poucos clientes novos. 📈\n\nPense: se só 2 ou 3 pessoas por mês te encontrarem pelo Google, quanto isso representa no fim do ano?\n\n💬 Comente SITE que eu te mando um exemplo pronto no Direct.\n📲 Prefere WhatsApp? O link está na bio.\n📍 GNZ01 · Andradas e região\n.\n.\n#andradas #andradasmg #criacaodesites #investimento #siteprofissional",
     "tentativas": 1,
-    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-27_story6",
-    "status": "pendente",
+    "status": "pulado",
     "quando": "2026-12-27T19:30:00-03:00",
     "tipo": "story",
     "tema": "sites",
@@ -7592,7 +7593,8 @@
     ],
     "legenda": "",
     "tentativas": 1,
-    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)",
+    "motivo": "atrasou mais de 3 horas (agendamento do GitHub)"
   },
   {
     "id": "2026-12-27_story7",
@@ -7604,7 +7606,9 @@
     "imagens": [
       "midia/2026-12-27/stories/7.jpg"
     ],
-    "legenda": ""
+    "legenda": "",
+    "tentativas": 1,
+    "ultimo_erro": "Erro da API: Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (/media)"
   },
   {
     "id": "2026-12-28_story1",
